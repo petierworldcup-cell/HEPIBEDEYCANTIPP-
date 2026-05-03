@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Bae!</title>
+    <style>
+        :root {
+            --pink-soft: #ffc0cb;
+            --pink-bright: #ff69b4;
+            --white: #ffffff;
+        }
+
+        body, html {
+            margin: 0; padding: 0;
+            font-family: 'Arial Rounded MT Bold', sans-serif;
+            background-color: var(--pink-soft);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        section {
+            display: none;
+            width: 100%;
+            height: 100vh;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            background: linear-gradient(to bottom, #fff0f5, #ffc0cb);
+        }
+
+        .active { display: flex; }
+
+        /* Halaman 1 */
+        .envelope {
+            width: 200px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .loopy-char {
+            width: 80px;
+            margin-bottom: -20px;
+        }
+
+        /* Halaman 2 */
+        .cloud-loopy {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 150px;
+        }
+        .heart-emoji {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            font-size: 50px;
+            transform: rotate(20deg);
+        }
+
+        /* Halaman 3 & 4 (Polaroid) */
+        .polaroid {
+            background: white;
+            padding: 10px 10px 25px 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border-radius: 5px;
+            margin: 10px;
+        }
+        .polaroid img {
+            width: 200px;
+            height: 250px;
+            object-fit: cover;
+        }
+        .main-photo img {
+            width: 300px;
+            border-radius: 15px;
+        }
+        .message-box {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            max-width: 80%;
+            color: #333;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        /* Tombol */
+        .btn {
+            background: var(--pink-bright);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+        }
+
+        /* Efek Love Jatuh */
+        .heart-fall {
+            position: fixed;
+            top: -10px;
+            color: pink;
+            font-size: 20px;
+            user-select: none;
+            pointer-events: none;
+            z-index: 999;
+            animation: fall linear forwards;
+        }
+        @keyframes fall {
+            to { transform: translateY(105vh); }
+        }
+
+        /* Halaman 4 (Scrollable) */
+        #page4 { height: auto; padding: 50px 0; }
+    </style>
+</head>
+<body>
+
+    <!-- Musik (Audio Source) -->
+    <!-- Catatan: Lagu akan diputar dari detik ke-48 (saat lirik "It's from the way...") -->
+    <audio id="bgMusic">
+        <source src="https://files.catbox.moe/5m3l0q.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Halaman 1 -->
+    <section id="page1" class="active">
+        <img src="https://i.pinimg.com/originals/c1/9d/28/c19d28710372337728da5e0225d304a9.png" class="loopy-char" alt="loopy">
+        <div class="envelope">📩</div>
+        <button class="btn" onclick="goToPage(2)">Click Here!</button>
+    </section>
+
+    <!-- Halaman 2 -->
+    <section id="page2">
+        <img src="https://i.pinimg.com/originals/a0/0a/73/a00a73b4d6350f9227572d415712211a.png" class="cloud-loopy" alt="cloud loopy">
+        <h2 style="color: var(--pink-bright);">happy birthday baee!! happy birthday baee!! wihh udah 15 tahun nihh cantiknyaa akuu</h2>
+        <div class="heart-emoji">🤍</div>
+        <button class="btn" onclick="goToPage(3)">click here again cantik!!</button>
+    </section>
+
+    <!-- Halaman 3 -->
+    <section id="page3">
+        <div class="main-photo">
+            <img src="https://lh3.googleusercontent.com/d/1Th4f4-hyo3TM6uPcYwDReNqpvXmKqtEq" alt="Foto Utama">
+        </div>
+        <div class="message-box">
+            anak kecil ini suda besar yaa, gak kerasa sekarang kamu udah 15 tahun.
+
+happy birthday yaa bae, selamat ulang tahun buat orang yang selalu punya tempat spesial di hati aku. hari ini hari kamu, dan aku cuma pengen kamu tau kalau aku bener-bener bersyukur banget bisa kenal kamu, bisa deket sama kamu, dan bisa jadi bagian kecil dari cerita hidup kamu.
+
+makasih ya udah jadi kamu, yang selalu bikin hari-hari aku jadi lebih berwarna. makasih buat semua senyum kamu, perhatian kamu, dan semua hal kecil yang mungkin kamu gak sadar tapi selalu bikin aku bahagia.
+
+di umur kamu yang sekarang ini, aku harap semua hal baik dateng ke hidup kamu. semoga kamu selalu sehat, selalu bahagia, semua yang kamu pengenin bisa tercapai, dan semoga kamu selalu dikelilingi orang-orang yang sayang sama kamu.
+
+aku juga berharap kamu tetep jadi pribadi yang aku kenal, yang kuat, yang manis, yang kadang ngeselin tapi selalu bikin kangen. jangan capek buat kejar semua mimpi kamu ya, aku percaya kamu bisa dapetin semua yang kamu mau.
+
+dan buat aku sendiri, aku cuma pengen bilang kalau aku seneng banget punya kamu. semoga aku masih bisa terus ada di samping kamu, nemenin kamu, denger cerita kamu, dan ngerayain banyak ulang tahun kamu berikutnya.
+
+sekali lagi happy birthday ya bae. makin besar sekarang, tapi buat aku kamu tetep anak kecil kesayangan aku. i love you, lebih banyak dari yang bisa aku jelasin pake kata-kata 🤍
+
+        </div>
+        
+        <div style="position: absolute; top: 10px; left: 10px; transform: rotate(-10deg);" class="polaroid">
+            <img src="https://lh3.googleusercontent.com/d/1nYom6UBTflzLMabjdl_crOUpym8wzw4y" style="width: 100px; height: 120px;">
+            <p style="font-size: 10px; color: black;">look how pretty u are</p>
+        </div>
+
+        <div style="position: absolute; right: 20px; top: 30%;" class="polaroid">
+            <img src="https://lh3.googleusercontent.com/d/1I9pQ15l3Zwvll2pjSnRJhMvwwjKwJibj" style="width: 120px; height: 140px;">
+            <p style="font-size: 10px; color: black;">hihihi sayangku cantik anett</p>
+        </div>
+
+        <button class="btn" onclick="goToPage(4)">Scroll Down sayang 👇</button>
+    </section>
+
+    <!-- Halaman 4 -->
+    <section id="page4">
+        <h1 style="color: var(--pink-bright);">harapan aku buat kamu</h1>
+        <div class="message-box">
+            buat masa depan kamu, aku berharap jalan kamu selalu dipermudah. semoga semua mimpi yang sekarang masih kamu simpen pelan-pelan bisa jadi kenyataan. aku harap kamu tumbuh jadi versi terbaik dari diri kamu sendiri, jadi orang yang sukses, bahagia, dan selalu bangga sama semua usaha yang udah kamu lewatin.
+
+semoga nanti di masa depan kamu bisa dapetin semua hal yang kamu perjuangin, sekolah yang kamu mau, cita-cita yang kamu impiin, dan hidup yang penuh sama hal-hal baik. kalau suatu saat jalan kamu terasa berat, aku harap kamu tetep kuat dan gak pernah ngeraguin kemampuan kamu sendiri, karena aku percaya kamu bisa lewatin semuanya.
+
+aku juga berharap senyum kamu tetep sama, tetep tulus, dan selalu ada alasan buat kamu bahagia setiap harinya. semoga masa depan kamu dipenuhi banyak pencapaian, kebahagiaan, dan orang-orang yang selalu support kamu, termasuk aku yang pengen terus ada buat liat kamu berkembang dan sukses nanti.
+
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+            <div class="polaroid" style="transform: rotate(-5deg);">
+                <img src="https://lh3.googleusercontent.com/d/1nKzlOe9GeUGHd7Vmxw553WlngYq__DmW">
+                <p style="font-size: 10px; color: black;">ini cintaku, duniaku, semestaku</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(5deg);">
+                <img src="https://lh3.googleusercontent.com/d/1z92rFiLIgMYlBFhKfWd1r5SF1S9oaWfn">
+                <p style="font-size: 10px; color: black;">cantik kan cantik kan cantik kan</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; font-size: 50px;">🌸 💜 💙</div>
+    </section>
+
+    <script>
+        const audio = document.getElementById('bgMusic');
+
+        function goToPage(num) {
+            // Sembunyikan semua section
+            document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+            // Tampilkan section tujuan
+            const nextPage = document.getElementById('page' + num);
+            nextPage.classList.add('active');
+
+            // Play Musik saat klik pertama (Page 2)
+            if(num === 2) {
+                audio.currentTime = 48; // Lompat ke lirik "It's from the way..."
+                audio.play();
+                startHeartFall();
+            }
+
+            if(num === 4) {
+                window.scrollTo(0, document.getElementById('page4').offsetTop);
+            }
+        }
+
+        function startHeartFall() {
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.classList.add('heart-fall');
+                heart.innerText = '💗';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 5000);
+            }, 300);
+        }
+    </script>
+</body>
+</html>
